@@ -283,7 +283,7 @@
         "type": "git",
         "git": {
           "repositoryUrl": "https://github.com/mono/skia.git",
-          "commitHash": "ea813f0e2f9468406babdc1ee589d41eddd48167"
+          "commitHash": "7ee3cab48b7b1a8324625988fcefea4eb23a8b92"
         }
       }
     },
